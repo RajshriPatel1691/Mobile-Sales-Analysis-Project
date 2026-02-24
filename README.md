@@ -83,7 +83,8 @@ DIVIDE([Total Sales], [Transactions])
 
 ## 📷 Dashboard Preview
 
-(Add dashboard screenshot here)
+
+![Mobile Sales Dashboard](Mobile_Sales_Analysis_PowerBI/Mobile_Sales_dashboard.png)
 
 ---
 
